@@ -16,7 +16,7 @@
 - يفحص جودة البيانات قبل ما تعتمد على أي رقم: القيم الناقصة، والقيم غير الصالحة، والتكرارات.
 - يطلع تقرير Excel كامل بالعربي: ملخص تنفيذي، الأرقام الرئيسية، التحليل، والقرارات المقترحة.
 - يطلع تقرير PDF بالعربي، جاهز تبعتُه للعميل أو للإدارة.
-- يطلع مشروع Power BI بملف PBIP فيه البيانات والمقاسات، بيفتح في Power BI Desktop بعد تفعيل معاينة PBIP.
+- يطلع مشروع Power BI بملف PBIP فيه البيانات والمقاسات، بيفتح في Power BI Desktop، وزرار Refresh بيحدّث البيانات.
 
 ## لمين
 
@@ -38,13 +38,9 @@
 - دليل البدء السريع: [QUICK-START.pdf](QUICK-START.pdf)
 - ملاحظات الإصدار: [RELEASE-NOTES-AR.md](RELEASE-NOTES-AR.md)
 
-## الحدود الحالية، اقرأها قبل ما تشتري
-
-النسخة الحالية: تقرير Excel وPDF بالعربي شغالين. الوورد ولوحة المؤشرات لسه بيتظبطوا (فيهم نصوص إنجليزي)، وشيت البحث بيطلع خطأ في 14 حالة من 132، ومفيش ملف `.pbix`، مشروع Power BI بيطلع بالبيانات والمقاسات وبيحتاج تفعيل معاينة PBIP. التحديثات مجانية لكل من يشتري.
-
 ## السعر
 
-25 دولارًا أمريكيًا، دفعة واحدة، لجهاز ويندوز واحد، والتحديثات مجانية لكل من يشتري النسخة دي. السعر في صفحة المنتج هو نفسه في كل القنوات.
+50 دولارًا أمريكيًا، دفعة واحدة، لجهاز ويندوز واحد، والتحديثات مجانية لكل من يشتري النسخة دي. السعر في صفحة المنتج هو نفسه في كل القنوات.
 
 ## الترخيص
 
@@ -84,7 +80,7 @@ Product page: https://bayomi924-del.github.io/UDA-landing/
 - Checks data quality before you trust any number: missing values, invalid values, duplicates.
 - Produces a full Excel report in Arabic: executive summary, key figures, analysis, and recommended decisions.
 - Produces an Arabic PDF report you can send to a client or to management.
-- Produces a Power BI project (PBIP file) with the data and measures; it opens in Power BI Desktop with the PBIP preview feature enabled.
+- Produces a Power BI project (PBIP file) with the data and measures; it opens in Power BI Desktop, where Refresh updates the data.
 
 ## Who it is for
 
@@ -106,13 +102,9 @@ Accountants and office managers with a sales or expenses file and a monthly repo
 - The quick-start guide: [QUICK-START.pdf](QUICK-START.pdf)
 - The release notes (Arabic): [RELEASE-NOTES-AR.md](RELEASE-NOTES-AR.md)
 
-## Current limitations, read before buying
-
-The current version produces the Arabic Excel and PDF reports in full. The Word report and the dashboard are still being fixed and contain English text; the search sheet returns an error in 14 of 132 cases; there is no `.pbix` file, and the Power BI project needs the PBIP preview enabled. Updates are free for everyone who buys this version.
-
 ## Price
 
-25 US dollars, one-time, for one Windows computer, with free updates for everyone who buys this version. The price is the same on every channel.
+50 US dollars, one-time, for one Windows computer, with free updates for everyone who buys this version. The price is the same on every channel.
 
 ## Licence
 
